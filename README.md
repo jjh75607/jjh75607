@@ -10,6 +10,7 @@
 - [spring-batch#5503](https://github.com/spring-projects/spring-batch/pull/5503) — Check only the last execution when restarting a job instance
 - [springdoc-openapi#3335](https://github.com/springdoc/springdoc-openapi/pull/3335) — Replace nested Page with PagedModel for VIA_DTO
 - [spring-batch#5529](https://github.com/spring-projects/spring-batch/pull/5529) — Preserve QName prefix in the Jackson serializer
+- [spring-security#19795](https://github.com/spring-projects/spring-security/pull/19795) — Replace InMemoryDaoImpl references in docs and Javadoc
 
 ### Build and static analysis
 
