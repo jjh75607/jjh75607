@@ -31,7 +31,6 @@
 - [mapstruct#4122](https://github.com/mapstruct/mapstruct/pull/4122) — Fix target-this source being reported as unmapped
 - [resilience4j#2513](https://github.com/resilience4j/resilience4j/pull/2513) — Check the initial interval for capped backoff
 - [h2database#4415](https://github.com/h2database/h2database/pull/4415) — Round LN(3) assertions so log.sql passes on aarch64
-- [reactor-core#4416](https://github.com/reactor/reactor-core/pull/4416) — Expire replay sink elements after termination
 
 <!--
 **jjh75607/jjh75607** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
